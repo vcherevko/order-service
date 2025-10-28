@@ -1,0 +1,6 @@
+@order_api_HostAddress = http://localhost:5168
+
+POST {{order_api_HostAddress}}/order/
+Accept: application/json
+
+###
